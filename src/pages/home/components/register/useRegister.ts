@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { registerUser } from "../services/authService";
+import { registerUser } from "../../../../services/authService";
 
 export function useRegister(onSuccess?: () => void) {
   const [loading, setLoading] = useState(false);

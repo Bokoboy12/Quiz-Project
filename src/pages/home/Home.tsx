@@ -1,6 +1,6 @@
 import { useState } from "react";
-import RegisterModal from "../registerModal";
-import LoginModal from "../loginModal";
+import RegisterModal from "./components/register";
+import LoginModal from "./components/login";
 import "./Home.css";
 
 function Home() {
@@ -12,7 +12,7 @@ function Home() {
       <section className="hero-section">
         <div className="container">
           <h1>
-            <span>Ambisius </span>Quiz
+            <span>Ambis mini </span>Quiz.
           </h1>
           <p>
             Mini Quiz Ambis adalah platform kuis berbasis web untuk membantu
@@ -23,7 +23,7 @@ function Home() {
           </p>
           <div className="btn">
             <button className="start-btn" onClick={() => setShowLogin(true)}>
-              Start Quiz
+              Login
             </button>
             <button
               className="regist-btn"

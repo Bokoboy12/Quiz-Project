@@ -1,0 +1,62 @@
+.section-sidebar {
+  font-family: "Roboto", sans-serif;
+  display: flex;
+}
+
+.sidebar {
+  background: #0030aa;
+  flex: 2;
+  top: 0;
+  width: 200px;
+  height: 100vh;
+  position: fixed;
+  transition: left 0.3s ease;
+}
+
+.user-section {
+  height: 200px;
+  padding: 10px;
+  text-align: center;
+  align-content: center;
+  border-bottom: 1px solid #ffffff;
+}
+
+.user-section img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.menu-dashboard {
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-dashboard li {
+  color: #ffffff;
+  padding: 15px 20px;
+  text-decoration: none;
+  border-bottom: 1px solid #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+.menu-profile li {
+  color: #ffffff;
+  min-height: 500px;
+  padding: 15px 20px;
+  text-decoration: none;
+  border-bottom: 1px solid #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+.menu-dashboard li:hover {
+  background-color: #002080;
+  cursor: pointer;
+}
+
+.menu-profile li:hover {
+  background-color: #002080;
+  cursor: pointer;
+}

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { useState } from "react";
-import LoginModal from "../loginModal";
+import LoginModal from "../../pages/home/components/login/loginModal";
 
 import "./navbar.css";
 
@@ -12,7 +12,7 @@ function Navbar() {
       <section className="header">
         <nav className="navbar">
           <h1>
-            <span>AmbisMini </span>Quiz.
+            <span>Ambisius </span>Academy
           </h1>
 
           <div className="nav-links">
@@ -22,17 +22,20 @@ function Navbar() {
                 <Link to="/">Home</Link>
               </li>
               <li>
-                <Link to="/">About</Link>
+                <Link to="/about">About</Link>
               </li>
               <li>
-                  <Link
-                    to=""
-                    className="btn-login"
-                    onClick={() => setShowLogin(true)}
-                  >
-                    <span>Login</span>
-                  </Link>
+                <Link to="/services">Services</Link>
               </li>
+              {/* <li>
+                <Link
+                  to=""
+                  className="btn-login"
+                  onClick={() => setShowLogin(true)}
+                >
+                  <span>Login</span>
+                </Link>
+              </li> */}
             </ul>
           </div>
           <i className="fa fa-bars"></i>

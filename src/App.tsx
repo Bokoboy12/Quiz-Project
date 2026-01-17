@@ -1,5 +1,9 @@
 import { Routes, Route } from "react-router-dom";
-import { Home, Navbar } from "./components";
+import { Navbar } from "./components";
+import Home from "./pages/home";
+
+import { Dashboard } from "./pages/dashboard";
+import { SidebarNav } from "./pages/dashboard/components/sidebar";
 
 function App() {
   return (
@@ -11,6 +15,15 @@ function App() {
             <div>
               <Navbar />
               <Home />
+            </div>
+          }
+        ></Route>
+        <Route
+          path="/dashboard"
+          element={
+            <div>
+              <Dashboard />
+              <SidebarNav />
             </div>
           }
         ></Route>

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { useLogin } from "./useLogin";
 import "./loginModal.css";
 
@@ -10,7 +11,13 @@ function LoginModal({ onClose }: LoginModalProps) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  const { login, loading, error } = useLogin(onClose);
+  // navigasi setelah login berhasil
+  const navigate = useNavigate();
+
+  const { login, loading, error } = useLogin(() => {
+    onClose(); // tutup modal
+    navigate("/dashboard"); // redirect ke dashboard
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
