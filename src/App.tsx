@@ -1,9 +1,12 @@
+// src/App.tsx
 import { Routes, Route } from "react-router-dom";
 import { Navbar } from "./components";
-import Home from "./pages/home";
-
 import { Dashboard } from "./pages/dashboard";
 import { SidebarNav } from "./pages/dashboard/components/sidebar";
+
+// import pages
+import Home from "./pages/home";
+import Profile from "./pages/dashboard/components/profile/components/get-profile/profile";
 
 function App() {
   return (
@@ -24,6 +27,15 @@ function App() {
             <div>
               <Dashboard />
               <SidebarNav />
+            </div>
+          }
+        ></Route>
+        <Route
+          path="/profile"
+          element={
+            <div>
+              <SidebarNav />
+              <Dashboard />
             </div>
           }
         ></Route>

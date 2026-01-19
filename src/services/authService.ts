@@ -25,7 +25,7 @@ export async function registerUser(payload: RegisterPayload) {
   return data;
 }
 
-// Define the payload type for registration
+// Define the payload type for login
 type LoginPayload = {
   email: string;
   password: string;

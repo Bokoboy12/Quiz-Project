@@ -1,62 +1,134 @@
 .section-sidebar {
   font-family: "Roboto", sans-serif;
   display: flex;
+  position: relative;
 }
 
-.sidebar {
-  background: #0030aa;
+.sidebar-container {
+  background: #111111;
   flex: 2;
   top: 0;
-  width: 200px;
+  width: 240px;
   height: 100vh;
   position: fixed;
   transition: left 0.3s ease;
+  box-shadow: 7px 0 10px 0 rgba(0, 0, 0.3, 0.3);
 }
 
 .user-section {
-  height: 200px;
-  padding: 10px;
+  height: 30px;
+  padding: 20px;
   text-align: center;
   align-content: center;
-  border-bottom: 1px solid #ffffff;
 }
 
-.user-section img {
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  margin-bottom: 10px;
+.user-section h1 {
+  color: white;
+  font-size: 20px;
 }
 
-.menu-dashboard {
+.menu-sidebar {
   background-color: transparent;
   display: flex;
   flex-direction: column;
 }
 
-.menu-dashboard li {
+/* Sidebar menu */
+.item {
+  margin-bottom: 10px;
   color: #ffffff;
-  padding: 15px 20px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
   text-decoration: none;
   border-bottom: 1px solid #ffffff;
   transition: background-color 0.3s ease;
 }
 
-.menu-profile li {
-  color: #ffffff;
-  min-height: 500px;
-  padding: 15px 20px;
+.item span {
+  margin-left: 10px;
+  font-size: 16px;
+}
+
+.fa-icons {
+  font-size: 20px;
+}
+
+.item:hover {
+  background-color: #222;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background: #222;
+}
+
+/* Sidebar menu */
+.item-sidebar {
+  width: 90%;
+  background: #111;
+  color: white;
+  padding: 10px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 12px;
+  background: #1a1a1a;
+  border-radius: 6px;
+}
+
+/* ARROW ROTATE */
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+/* SUBMENU SLIDE */
+.submenu {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.35s ease;
+  margin-left: 10px;
+}
+
+.submenu.open {
+  max-height: 500px;
+}
+
+.submenu a {
+  display: block;
+  padding: 10px;
+  color: #ccc;
   text-decoration: none;
-  border-bottom: 1px solid #ffffff;
-  transition: background-color 0.3s ease;
-}
-
-.menu-dashboard li:hover {
-  background-color: #002080;
   cursor: pointer;
 }
 
-.menu-profile li:hover {
-  background-color: #002080;
+.submenu a:hover {
+  color: white;
+}
+
+.btn-logout {
+  position: absolute;
+  bottom: 50px;
+  left: 10px;
+  width: 90%;
+  padding: 10px;
+  background-color: #1a1a1a;
+  color: #ccc;
+  border: none;
+  border-radius: 4px;
   cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-logout:hover {
+  color: white;
+  background-color: #222;
+  transition: 0.5s;
 }
